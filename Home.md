@@ -1,16 +1,1 @@
-https://www.udemy.com/unity-master-video-game-development-the-complete-course/?couponCode=SS_FREE&siteID=bnwWbXPyqPU-9szmSOnExnyd8I7DfF66yA&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/red-hat-linux-centos-rhcsa/?couponCode=WOO052816&siteID=bnwWbXPyqPU-K1t_fnptHs7PiB0k6Vr7Ig&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/unity-master-video-game-development-the-complete-course/?couponCode=SS_FREE&siteID=bnwWbXPyqPU-9szmSOnExnyd8I7DfF66yA&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/learn-angular-2-from-beginner-to-advanced/?couponCode=jerrybanfield&siteID=bnwWbXPyqPU-R_vPrLtBtqewMNnEtQyOOA&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/ultimate-web/?couponCode=LRNWEB&siteID=bnwWbXPyqPU-jq9dQdPpWJc_XyuPD7fZ7g&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/build-ecommerce-wordpress-site-with-seo/?couponCode=FREEPROMO&siteID=bnwWbXPyqPU-dgjzvyuJTxwW5EJlshtMcw&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/hibernate-fundamentals/?couponCode=HIBERNATEFREE&siteID=bnwWbXPyqPU-Dcgs4rvNqAZDBqh5kzEPcg&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/professional-outdoor-photography-retouching-techniques/?couponCode=PSLRPROMO&siteID=bnwWbXPyqPU-pjePfA0TI9Sz.KRnDpijKQ&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/wordpress-beginners/?couponCode=WPFREE4&siteID=bnwWbXPyqPU-KUECdnKsFxQc6i5cLOzWJg&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/viral-content-buzz-boost-your-blog-traffic-by-500/?couponCode=VIRALITYNOW&siteID=bnwWbXPyqPU-MUsQtjIZkdODHUoT.Gdr8A&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/super-easy-google-adsense-method-2016/?couponCode=BPVT15K&siteID=bnwWbXPyqPU-.LisqUXMVT3gJfH4Us7Z1w&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/angular-crash-course-for-beginners/?couponCode=GIFT22&siteID=bnwWbXPyqPU-E12MPYDCCeEb2eUX8AsWag&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/how-to-build-a-website-from-scratch-blogging-blueprint/?couponCode=REVIEWSPECIAL0X&siteID=bnwWbXPyqPU-aZM6yt8GdN36G1h2nRWTfw&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/create-single-page-website-using-twitter-bootstrap/?couponCode=NewsLetterJay&siteID=bnwWbXPyqPU-NysTG3ZemF6IVdhBad17Sw&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/learn-how-to-use-unity-55-to-develop-and-publish-games/?couponCode=PROMO24&siteID=bnwWbXPyqPU-rJyMtc8CVn8Uem2YTIIsgg&LSNPUBID=bnwWbXPyqPU
-https://www.udemy.com/vuejs-introduction-to-vuejs-javascript-framework/?couponCode=FREEVUE&siteID=bnwWbXPyqPU-aPGiA1iTL7Ck4UP_zDAPag&LSNPUBID=bnwWbXPyqPU
+Udemy <3
