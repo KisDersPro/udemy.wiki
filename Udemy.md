@@ -5,5 +5,6 @@ Trang học : https://www.udemy.com/
 Tài khoản : doanbactam.me@gmail.com
 Pass : j2team
 
-Cập nhật ngày 8/9 : 
-Cập nhật ngày 7/9 : 173 khóa học 
+Cập nhật 10/8 : 310 Khóa học
+Cập nhật ngày 9/8 : 262 Khóa học
+Cập nhật ngày 7/8 : 173 khóa học 
