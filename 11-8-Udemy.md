@@ -14,3 +14,4 @@ https://www.udemy.com/learn-csharp-by-building-applications/?couponCode=FREEDEAL
 https://www.udemy.com/cover-letter/?couponCode=FREEPASS
 https://www.udemy.com/learn-programming-in-python-with-the-power-of-animation/?couponCode=PBCUDEMYGROUPS
 https://www.udemy.com/bootstrap-web/?couponCode=B4-FREE
+https://www.udemy.com/ear-training-for-the-very-beginner-vol2/?couponCode=FREEAUGUST
